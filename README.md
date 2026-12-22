@@ -1,2 +1,2 @@
-# Djamuo
-Web for Omah Djamu
+# omahdjamu
+this is a website for omah djamu
